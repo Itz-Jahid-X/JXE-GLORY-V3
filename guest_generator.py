@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-JXE BR RANK GLORY — Non-Active & Fast Guest Account Generator
+JXE BR ANK GLORY — Non-Active & Fast Guest Account Generator
 Integrated from Guest Generator reference for JXE Web System.
 Default: 4 accounts, JXE prefix, Non-Active mode.
 """
